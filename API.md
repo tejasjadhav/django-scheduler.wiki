@@ -39,6 +39,10 @@ TaskScheduler.schedule(
 
 **Output**
 ```
+UUID('4bc150f4-1427-4aee-8c13-fbce13d4e796')
+```
+
+**Celery Output**
 [2017-05-07T20:30:00] Just saying hello (1, 2, 3) {'a': 'Apple', 'b': 'Banana'}
 [2017-05-07T21:30:00] Just saying hello (1, 2, 3) {'a': 'Apple', 'b': 'Banana'}
 [2017-05-07T22:30:00] Just saying hello (1, 2, 3) {'a': 'Apple', 'b': 'Banana'}
